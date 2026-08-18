@@ -1,0 +1,16 @@
+{
+  "name": "vgroup-product-cleaner",
+  "version": "1.0.0",
+  "description": "Cleans products.csv and fills in missing descriptions via the Claude API",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "clean-products.mjs",
+  "scripts": {
+    "start": "node --env-file=.env clean-products.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0"
+  }
+}
